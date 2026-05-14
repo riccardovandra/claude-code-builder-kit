@@ -1,0 +1,30 @@
+{
+  "skill_name": "SKILL_NAME",
+  "domain": "business",
+  "evals": [
+    {
+      "id": 1,
+      "name": "basic-use-case",
+      "prompt": "A realistic user prompt that exercises the skill's core capability",
+      "expected_output": "Description of what good output looks like",
+      "files": [],
+      "expectations": [
+        "Output includes [specific required element]",
+        "Output is formatted as [expected format]",
+        "Output does NOT include [unwanted element]",
+        "Output addresses the user's specific situation, not generic advice"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "edge-case",
+      "prompt": "A more challenging or unusual prompt that tests skill boundaries",
+      "expected_output": "Description of what good output looks like for this edge case",
+      "files": [],
+      "expectations": [
+        "Skill handles the unusual input gracefully",
+        "Output quality is comparable to the basic use case"
+      ]
+    }
+  ]
+}
